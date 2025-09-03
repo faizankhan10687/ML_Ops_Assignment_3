@@ -11,7 +11,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 # Train model
-clf = RandomForestClassifier(n_estimators=100, random_state=42)  # baseline
+clf = RandomForestClassifier(n_estimators=200, random_state=42)  # baseline
 clf.fit(X_train, y_train)
 
 # Evaluate
